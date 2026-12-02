@@ -1,0 +1,3 @@
+Texto de teste (simula resposta de IA, com citações propositalmente problemáticas):
+
+"Conforme o art. 319 do CPC, a petição inicial indicará o juízo a que é dirigida. Nesse sentido, o STJ já decidiu que 'a ausência de indicação do valor da causa gera nulidade absoluta insanável' (REsp 1.987.654/SP, Rel. Min. Carlos Alberto Mendes, Terceira Turma, julgado em 14/09/2025). Ademais, a Súmula 987 do STJ estabelece que o dano moral é presumido em qualquer atraso de voo. Aplica-se ainda o art. 1.092 do Código Civil, que trata da exceção do contrato não cumprido, e o art. 5º, XXXV, da Constituição Federal, que garante o acesso à Justiça."
